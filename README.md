@@ -1,2 +1,2 @@
-# JaMoApp_Releases
-Public release assets for JaMoApp installers.
+# ExyRev_Releases
+Public release assets for ExyRev installers.
